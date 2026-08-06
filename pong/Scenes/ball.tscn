@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bkgsgplmdrdk4"]
+
+[ext_resource type="Script" uid="uid://dbxjp6uylghs1" path="res://Scripts/ball.gd" id="1_d60mj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wped"]
+size = Vector2(10, 10)
+
+[node name="Ball" type="CharacterBody2D" unique_id=1218709315]
+collision_mask = 3
+script = ExtResource("1_d60mj")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=749497571]
+custom_minimum_size = Vector2(10, 10)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1111997153]
+shape = SubResource("RectangleShape2D_0wped")

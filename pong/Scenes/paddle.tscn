@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bkadht57160lf"]
+
+[ext_resource type="Script" uid="uid://c4r2iprfvwx6q" path="res://Scripts/paddle.gd" id="1_nxw3c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4i5qm"]
+size = Vector2(20, 120)
+
+[node name="Paddle" type="CharacterBody2D" unique_id=475621998]
+motion_mode = 1
+script = ExtResource("1_nxw3c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1479364660]
+shape = SubResource("RectangleShape2D_4i5qm")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=531774345]
+custom_minimum_size = Vector2(20, 120)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
